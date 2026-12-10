@@ -1,0 +1,42 @@
+{
+    "basketball": {
+        "time": "19:30",
+        "min_duration": 5,
+        "max_duration": 5,
+        "time_variation": 5
+    },
+    "volleyball": {
+        "time": "19:30",
+        "min_duration": 90,
+        "max_duration": 95,
+        "time_variation": 0
+    },
+    "schedule": {
+        "0": "gym",
+        "1": "gym",
+        "2": "gym",
+        "3": "gym",
+        "4": "gym",
+        "5": "gym"
+    },
+    "history_start": "2026-09-01",
+    "history_end": "2026-12-10",
+    "excluded_dates": [
+        {
+            "start": "2026-10-26",
+            "end": "2026-11-01"
+        }
+    ],
+    "gym": {
+        "time": "17:56",
+        "min_duration": 60,
+        "max_duration": 90,
+        "time_variation": 60
+    },
+    "running": {
+        "time": "18:00",
+        "min_duration": 3,
+        "max_duration": 4,
+        "time_variation": 5
+    }
+}
